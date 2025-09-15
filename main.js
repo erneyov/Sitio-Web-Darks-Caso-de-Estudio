@@ -1,8 +1,8 @@
 /**
 * Template Name: Vesperr
 * Template URL: https://bootstrapmade.com/vesperr-free-bootstrap-template/
-* Updated: Aug 07 2024 with Bootstrap v5.3.3
-* Author: BootstrapMade.com
+* Updated: SEP 07 2025 with Bootstrap v5.3.3
+* Author: Erney.com
 * License: https://bootstrapmade.com/license/
 */
 
